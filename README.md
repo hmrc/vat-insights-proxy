@@ -131,6 +131,20 @@ sequenceDiagram
     Proxy-->>-Consumer: 200 OK (proxied response)
 ```
 
+## SBT Updates Plugin
+This project uses the sbt-updates plugin to help manage dependency updates. For more information on how to use the plugin, please refer to the documentation:
+
+https://github.com/hmrc/platui/blob/main/docs/sbt-updates_plugin-usage.md#sbt-updates-plugin
+
+To check all dependencies (libraries and plugins) the easiest way is to use below command:
+
+```bash
+sbt ";dependencyUpdates; reload plugins; dependencyUpdates"
+```
+
+Keep in mind that the output will be split into two parts where the first one will have libraries and second plugins.
+
+
 
 ## License
 
